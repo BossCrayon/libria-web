@@ -21,6 +21,10 @@ Just your books, your library, and your reading experience.
 
 The latest stable Android APK is always published through GitHub Releases.
 
+[Open Libria in your browser](https://bosscrayon.github.io/libria-web/app/) to
+import supported books and comics into a local library. Online novel discovery
+requires a separate service for browser access.
+
 > **Android:** Download the APK from the latest release and install it on your Android device.
 
 If you are unsure which version to download, choose the **Latest Release**.
@@ -144,7 +148,7 @@ If Libria isn't working correctly, please report it.
 When reporting a problem, include:
 
 - Libria version
-- Android version
+- Android version or browser name and version
 - Device model
 - What you were trying to do
 - What happened
@@ -219,7 +223,7 @@ Supporting Libria should never be required simply to read.
 
 ## 📱 System Requirements
 
-Libria is currently developed for Android.
+Libria is available on Android and in a modern web browser.
 
 For the best experience, use a reasonably recent Android device with sufficient storage for downloaded books.
 
